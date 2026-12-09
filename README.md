@@ -28,6 +28,7 @@
   <img align="center" alt="Power BI" height="40" width="40" src="https://github.com/microsoft/PowerBI-Icons/blob/main/PNG/Power-BI.png?raw=true">
   <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="n8n" height="40" width="40" src="https://cdn.simpleicons.org/n8n/EA4C89">
+  <img align="center" alt="Claude" height="40" width="40" src="https://cdn.simpleicons.org/claude/D97757">
   <img align="center" alt="JavaScript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="TypeScript" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
   <img align="center" alt="React" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
@@ -77,7 +78,7 @@
 ### 📈 Atividade no GitHub
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=miliotte&theme=dracula&hide_border=true" alt="Gráfico de atividade" />
+  <img src="https://streak-stats.demolab.com?user=Miliotte&theme=dracula&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
 </div>
 
 ---
